@@ -1,6 +1,6 @@
 <!-- Typing SVG Banner -->
 <div align="center">
-  <a href="https://mujtabajawadi.vercel.app/">
+  <a href="https://vercel.app">
     <img src="https://demolab.com" alt="Typing SVG" />
   </a>
 </div>
@@ -12,7 +12,7 @@
 <!-- Profile Views & Portfolio Badges -->
 <div align="center">
   <img src="https://komarev.com" alt="Profile Views" />
-  <a href="https://mujtabajawadi.vercel.app/" target="_blank">
+  <a href="https://vercel.app" target="_blank">
     <img src="https://shields.io" alt="Portfolio" />
   </a>
   <a href="mailto:mujtabajawadi986@gmail.com">
@@ -28,7 +28,7 @@
 
 - 🌱 Currently deep-diving into **Next.js** and full-stack architecture
 - 💬 Ask me about **React, Node.js, Express, and MongoDB**
-- 🌐 Explore my live projects at **[mujtabajawadi.vercel.app](https://mujtabajawadi.vercel.app/)**
+- 🌐 Explore my live projects at **[mujtabajawadi.vercel.app](https://vercel.app)**
 - 📫 Reach out directly at **[mujtabajawadi986@gmail.com](mailto:mujtabajawadi986@gmail.com)**
 
 ---
@@ -67,7 +67,7 @@
 ### 🏆 GitHub Trophies
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
+  <a href="https://github.com">
     <img src="https://vercel.app" alt="GitHub Trophies" />
   </a>
 </div>
