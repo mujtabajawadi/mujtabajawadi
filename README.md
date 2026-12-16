@@ -1,88 +1,54 @@
-<!-- Typing SVG Banner -->
 <div align="center">
-  <a href="https://vercel.app">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-</div>
 
-<p align="center">
-  A passionate Full-Stack JavaScript Developer from Pakistan 🇵🇰 building scalable web applications.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muhammad%20Mujtaba%20Jawadi&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Muhammad Mujtaba Jawadi" />
 
-<!-- Profile Views & Portfolio Badges -->
-<div align="center">
-  <img src="https://komarev.com" alt="Profile Views" />
-  <a href="https://vercel.app" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <a href="mailto:mujtabajawadi986@gmail.com">
-    <img src="https://shields.io" alt="Email" />
-  </a>
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+JavaScript+Developer;From+Pakistan+%F0%9F%87%B5%F0%9F%87%B0;Currently+learning+Next.js" alt="Full-Stack JavaScript Developer from Pakistan" />
 
 <br/>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mujtabajawadi.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mujtabajawadi986@gmail.com)
 
-### 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=mujtabajawadi&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
-- 🌱 Currently deep-diving into **Next.js** and full-stack architecture
-- 💬 Ask me about **React, Node.js, Express, and MongoDB**
-- 🌐 Explore my live projects at **[mujtabajawadi.vercel.app](https://vercel.app)**
-- 📫 Reach out directly at **[mujtabajawadi986@gmail.com](mailto:mujtabajawadi986@gmail.com)**
+</div>
 
----
+## 👨‍💻 About Me
 
-### 🛠️ Tech Stack & Tools
+- 🌱 Currently learning **Next.js** and full-stack architecture
+- 💬 Ask me about **React, Node.js, Express and MongoDB**
+- 🌐 See my work at [mujtabajawadi.vercel.app](https://mujtabajawadi.vercel.app)
+- 📫 Reach me at **mujtabajawadi986@gmail.com**
+
+## 🛠️ Languages & Tools
 
 <div align="center">
 
-#### **Frontend**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Tailwind CSS](https://shields.io)
+**Frontend**
 
-#### **Backend & Databases**
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![Redis](https://shields.io)
-![Appwrite](https://shields.io)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" />
 
-#### **Tools & Design**
-![Git](https://shields.io)
-![Postman](https://shields.io)
-![Figma](https://shields.io)
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,appwrite" alt="Node.js, Express, MongoDB, Redis, Appwrite" />
+
+**Tools & Design**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma" alt="Git, GitHub, Postman, Figma" />
 
 </div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=mujtabajawadi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mujtabajawadi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/>
 
----
+<img src="https://streak-stats.demolab.com?user=mujtabajawadi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="GitHub Trophies" />
-  </a>
 </div>
 
-<br/>
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="180em" src="https://vercel.app" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
