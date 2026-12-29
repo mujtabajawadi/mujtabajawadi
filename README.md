@@ -16,7 +16,7 @@
 ## 👨‍💻 About Me
 
 - 🌱 Currently learning **Next.js** and full-stack architecture
-- 💬 Ask me about **React, Node.js, Express and MongoDB**
+- 💬 Ask me about **React, Node.js, Next.js, Express and MongoDB**
 - 🌐 See my work at [mujtabajawadi.vercel.app](https://mujtabajawadi.vercel.app)
 - 📫 Reach me at **mujtabajawadi986@gmail.com**
 
